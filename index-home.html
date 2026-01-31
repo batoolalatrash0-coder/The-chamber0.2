@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bethlehem Chamber - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Home Page Specific Styles */
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quick-actions {
+            padding: 70px 0;
+            background: var(--bg-light);
+        }
+
+        .quick-actions h2 {
+            margin-bottom: 50px;
+        }
+
+        .actions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .action-card {
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .action-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-color);
+        }
+
+        .action-card .icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .action-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: var(--primary-color);
+        }
+
+        .action-card p {
+            color: var(--text-light);
+            font-size: 14px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            min-height: 45px;
+        }
+
+        .btn-action {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--accent-color) 0%, #a31830 100%);
+            color: white;
+            padding: 10px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-action:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .about-preview {
+            padding: 70px 0;
+            background: white;
+        }
+
+        .about-preview h2 {
+            margin-bottom: 30px;
+        }
+
+        .about-preview .container {
+            max-width: 900px;
+        }
+
+        .about-preview p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .about-preview .btn-primary {
+            display: block;
+            width: fit-content;
+            margin: 30px auto 0;
+        }
+
+        .statistics {
+            padding: 70px 0;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2d5a8f 100%);
+            color: white;
+        }
+
+        .statistics h2 {
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.2);
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            background: rgba(255,255,255,0.15);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 52px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+
+        .stat-card p {
+            font-size: 16px;
+            font-weight: 500;
+            color: rgba(255,255,255,0.95);
+        }
+
+        @media (max-width: 768px) {
+            .quick-actions,
+            .about-preview,
+            .statistics {
+                padding: 50px 0;
+            }
+
+            .actions-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .action-card {
+                padding: 25px;
+            }
+
+            .stat-number {
+                font-size: 36px;
+            }
+
+            .about-preview p {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="lang-switcher">
+                    <a href="#" onclick="switchLanguage('en')" class="lang-btn active" data-lang="en">English</a>
+                    <span class="divider">|</span>
+                    <a href="#" onclick="switchLanguage('ar')" class="lang-btn" data-lang="ar">العربية</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <img src="https://www.bethlehem-chamber.org/assets/images/certificate.png?v=0.0.0.10" alt="BCCI Logo" style="height: 50px;">
+                    <span class="logo-text" data-en="Bethlehem Chamber" data-ar="غرفة تجارة بيت لحم">Bethlehem Chamber</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index-home.html" class="active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="about.html" data-en="About" data-ar="عن الغرفة">About</a></li>
+                    <li><a href="services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
+                    <li><a href="exhibitions.html" data-en="Exhibitions" data-ar="المعارض">Exhibitions</a></li>
+                    <li><a href="news.html" data-en="News" data-ar="الأخبار">News</a></li>
+                    <li><a href="membership.html" data-en="Membership" data-ar="العضوية">Membership</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 data-en="Welcome to Bethlehem Chamber of Commerce" data-ar="أهلا بك في غرفة تجارة بيت لحم">Welcome to Bethlehem Chamber of Commerce</h1>
+            <p data-en="integrated efforts and sustainable performance" data-ar="جهد متكامل وعطاء متواصل ">integrated efforts and sustainable performance</p>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions">
+        <div class="container">
+            <h2 data-en="Quick Access" data-ar="الوصول السريع">Quick Access</h2>
+            <div class="actions-grid">
+                <div class="action-card">
+                    <span class="icon">📋</span>
+                    <h3 data-en="Renew Membership" data-ar="تجديد العضوية">Renew Membership</h3>
+                    <p data-en="Renew your membership and stay connected with us" data-ar="جدد عضويتك وابقَ متصلاً بنا">Renew your membership and stay connected with us</p>
+                    <a href="membership.html" class="btn-action" data-en="Go" data-ar="اذهب">Go</a>
+                </div>
+                <div class="action-card">
+                    <span class="icon">🔍</span>
+                    <h3 data-en="Search Services" data-ar="البحث عن الخدمات">Search Services</h3>
+                    <p data-en="Find businesses and members in our directory" data-ar="ابحث عن الشركات والأعضاء في دليلنا">Find businesses and members in our directory</p>
+                    <a href="services.html" class="btn-action" data-en="Go" data-ar="اذهب">Go</a>
+                </div>
+                <div class="action-card">
+                    <span class="icon">📊</span>
+                    <h3 data-en="Check Status" data-ar="تحقق من الحالة">Check Status</h3>
+                    <p data-en="View your membership and account status" data-ar="اعرض حالة عضويتك وحسابك">View your membership and account status</p>
+                    <a href="membership.html" class="btn-action" data-en="Go" data-ar="اذهب">Go</a>
+                </div>
+                <div class="action-card">
+                    <span class="icon">📢</span>
+                    <h3 data-en="Latest News" data-ar="أحدث الأخبار">Latest News</h3>
+                    <p data-en="Stay updated with chamber news and events" data-ar="ابقَ على اطلاع مع أخبار الغرفة والأحداث">Stay updated with chamber news and events</p>
+                    <a href="news.html" class="btn-action" data-en="Go" data-ar="اذهب">Go</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+        <div class="container">
+            <h2 data-en="Our Mission & Vision" data-ar="مهمتنا ورؤيتنا">Our Mission & Vision</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px;">
+                <div>
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;" data-en="Our Mission" data-ar="مهمتنا">Our Mission</h3>
+                    <p data-en="To serve our members professionally and empower them with transparency, integrity, and credibility in an entrepreneurial business environment that supports innovation." data-ar="خدمة أعضائنا بمهنية وتمكينهم بالشفافية والنزاهة والمصداقية في بيئة أعمال ريادية تدعم الابتكار.">To serve our members professionally and empower them with transparency, integrity, and credibility in an entrepreneurial business environment that supports innovation.</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;" data-en="Our Vision" data-ar="رؤيتنا">Our Vision</h3>
+                    <p data-en="To be a leading chamber strengthening the private sector and creating a sustainable economic environment for local and international business growth." data-ar="أن تكون غرفة رائدة تقوي القطاع الخاص وتخلق بيئة اقتصادية مستدامة لنمو الأعمال المحلية والدولية.">To be a leading chamber strengthening the private sector and creating a sustainable economic environment for local and international business growth.</p>
+                </div>
+            </div>
+            <a href="about.html" class="btn-primary" style="margin-top: 30px; display: block; width: fit-content; margin-left: auto; margin-right: auto;" data-en="Learn More" data-ar="تعرف على المزيد">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="statistics">
+        <div class="container">
+            <h2 data-en="Our Achievements" data-ar="إنجازاتنا">Our Achievements</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">1,668</div>
+                    <p data-en="Active Members" data-ar="أعضاء نشطين">Active Members</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">522</div>
+                    <p data-en="Certificates Issued" data-ar="شهادات صادرة">Certificates Issued</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">17</div>
+                    <p data-en="Training Courses" data-ar="دورات تدريبية">Training Courses</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">6,487</div>
+                    <p data-en="Social Followers" data-ar="متابعون الوسائط">Social Followers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-ar="عن الغرفة">About Us</a></li>
+                        <li><a href="services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
+                        <li><a href="exhibitions.html" data-en="Exhibitions" data-ar="المعارض">Exhibitions</a></li>
+                        <li><a href="news.html" data-en="News" data-ar="الأخبار">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Information" data-ar="معلومات">Information</h4>
+                    <ul>
+                        <li><a href="membership.html" data-en="Membership" data-ar="العضوية">Membership</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                        <li><a href="#" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a></li>
+                        <li><a href="#" data-en="Terms" data-ar="الشروط">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Follow Us" data-ar="تابعنا">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/Bethlehem.BCCI" target="_blank">Facebook</a>
+                        <a href="https://www.youtube.com/user/BethlehemChamber1952" target="_blank">YouTube</a>
+                        <a href="https://wa.me/972592742742" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2026 Bethlehem Chamber of Commerce &amp; Industry. All rights reserved." data-ar="© 2026 غرفة تجارة بيت لحم. جميع الحقوق محفوظة.">&copy; 2026 Bethlehem Chamber of Commerce & Industry. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

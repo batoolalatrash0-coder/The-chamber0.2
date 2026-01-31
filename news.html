@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bethlehem Chamber - News</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="lang-switcher">
+                    <a href="#" onclick="switchLanguage('en')" class="lang-btn active" data-lang="en">English</a>
+                    <span class="divider">|</span>
+                    <a href="#" onclick="switchLanguage('ar')" class="lang-btn" data-lang="ar">العربية</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <img src="https://www.bethlehem-chamber.org/assets/images/certificate.png?v=0.0.0.10" alt="BCCI Logo" style="height: 50px;">
+                    <span class="logo-text" data-en="Bethlehem Chamber" data-ar="غرفة تجارة بيت لحم">Bethlehem Chamber</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index-home.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="about.html" data-en="About" data-ar="عن الغرفة">About</a></li>
+                    <li><a href="services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
+                    <li><a href="exhibitions.html" data-en="Exhibitions" data-ar="المعارض">Exhibitions</a></li>
+                    <li><a href="news.html" class="active" data-en="News" data-ar="الأخبار">News</a></li>
+                    <li><a href="membership.html" data-en="Membership" data-ar="العضوية">Membership</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="News &amp; Announcements" data-ar="الأخبار والإعلانات">News & Announcements</h1>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="page-content">
+        <div class="container">
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-label" data-en="Chamber News" data-ar="أخبار الغرفة">Chamber News</div>
+                    <h2 data-en="ISO 9001:2015 Certification Achieved" data-ar="تحقيق شهادة ISO 9001:2015">ISO 9001:2015 Certification Achieved</h2>
+                    <p class="news-date">26 November 2025</p>
+                    <p data-en="Bethlehem Chamber received ISO 9001:2015 certification in recognition of our commitment to highest quality standards and continuous improvement in all our services and operations." data-ar="حصلت غرفة تجارة بيت لحم على شهادة ISO 9001:2015 تقديراً لالتزامنا بأعلى معايير الجودة والتحسين المستمر في جميع خدماتنا وعملياتنا.">Bethlehem Chamber received ISO 9001:2015 certification in recognition of our commitment to highest quality standards and continuous improvement in all our services and operations.</p>
+                    <a href="#" class="read-more" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-label" data-en="Partnership" data-ar="شراكة">Partnership</div>
+                    <h2 data-en="Strategic Partnership with International Chambers" data-ar="شراكة استراتيجية مع الغرف الدولية">Strategic Partnership with International Chambers</h2>
+                    <p class="news-date">20 November 2025</p>
+                    <p data-en="Bethlehem Chamber announces new strategic partnerships with international trade chambers to enhance economic cooperation, business development, and cross-border opportunities for our members." data-ar="تعلن غرفة تجارة بيت لحم عن شراكات استراتيجية جديدة مع الغرف التجارية الدولية لتعزيز التعاون الاقتصادي وتطوير الأعمال والفرص عبر الحدود لأعضائنا.">Bethlehem Chamber announces new strategic partnerships with international trade chambers to enhance economic cooperation, business development, and cross-border opportunities for our members.</p>
+                    <a href="#" class="read-more" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-label" data-en="Training" data-ar="تدريب">Training</div>
+                    <h2 data-en="Financial Management Course for SMEs" data-ar="دورة الإدارة المالية للمشاريع الصغيرة والمتوسطة">Financial Management Course for SMEs</h2>
+                    <p class="news-date">15 November 2025</p>
+                    <p data-en="Specialized financial management training for small and medium-sized enterprises starting this month, covering budgeting, accounting, and financial planning strategies." data-ar="تدريب متخصص في الإدارة المالية للمشاريع الصغيرة والمتوسطة يبدأ هذا الشهر، ويغطي إعداد الميزانيات والمحاسبة واستراتيجيات التخطيط المالي.">Specialized financial management training for small and medium-sized enterprises starting this month, covering budgeting, accounting, and financial planning strategies.</p>
+                    <a href="#" class="read-more" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-label" data-en="Event" data-ar="حدث">Event</div>
+                    <h2 data-en="Networking Meeting with Business Leaders" data-ar="اجتماع تواصل مع قادة الأعمال">Networking Meeting with Business Leaders</h2>
+                    <p class="news-date">10 November 2025</p>
+                    <p data-en="Monthly networking event for business professionals to expand connections, explore opportunities, and build relationships with peers and potential partners in the business community." data-ar="حدث تواصل شهري لمحترفي الأعمال لتوسيع الشبكات واستكشاف الفرص وبناء العلاقات مع الزملاء والشركاء المحتملين في مجتمع الأعمال.">Monthly networking event for business professionals to expand connections, explore opportunities, and build relationships with peers and potential partners in the business community.</p>
+                    <a href="#" class="read-more" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-label" data-en="Technology" data-ar="تكنولوجيا">Technology</div>
+                    <h2 data-en="New Digital Services Platform Launched" data-ar="إطلاق منصة خدمات رقمية جديدة">New Digital Services Platform Launched</h2>
+                    <p class="news-date">05 November 2025</p>
+                    <p data-en="Bethlehem Chamber launches new digital platform offering comprehensive online services for members, including certificate applications, membership management, and account services." data-ar="تطلق غرفة تجارة بيت لحم منصة رقمية جديدة توفر خدمات إلكترونية شاملة للأعضاء، بما في ذلك تطبيقات الشهادات وإدارة العضوية والخدمات الحسابية.">Bethlehem Chamber launches new digital platform offering comprehensive online services for members, including certificate applications, membership management, and account services.</p>
+                    <a href="#" class="read-more" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-label" data-en="Support" data-ar="دعم">Support</div>
+                    <h2 data-en="Support Program for Emerging Businesses" data-ar="برنامج دعم المشاريع الناشئة">Support Program for Emerging Businesses</h2>
+                    <p class="news-date">01 November 2025</p>
+                    <p data-en="Comprehensive support program for startups and emerging businesses including training, consultation, networking opportunities, and access to business resources." data-ar="برنامج دعم شامل للمشاريع الناشئة والشركات الناشئة يشمل التدريب والاستشارة وفرص التواصل والوصول إلى موارد الأعمال.">Comprehensive support program for startups and emerging businesses including training, consultation, networking opportunities, and access to business resources.</p>
+                    <a href="#" class="read-more" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-ar="عن الغرفة">About Us</a></li>
+                        <li><a href="services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
+                        <li><a href="exhibitions.html" data-en="Exhibitions" data-ar="المعارض">Exhibitions</a></li>
+                        <li><a href="news.html" data-en="News" data-ar="الأخبار">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Information" data-ar="معلومات">Information</h4>
+                    <ul>
+                        <li><a href="membership.html" data-en="Membership" data-ar="العضوية">Membership</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                        <li><a href="#" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a></li>
+                        <li><a href="#" data-en="Terms" data-ar="الشروط">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Follow Us" data-ar="تابعنا">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/Bethlehem.BCCI" target="_blank">Facebook</a>
+                        <a href="https://www.youtube.com/user/BethlehemChamber1952" target="_blank">YouTube</a>
+                        <a href="https://wa.me/972592742742" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2026 Bethlehem Chamber of Commerce &amp; Industry. All rights reserved." data-ar="© 2026 غرفة تجارة بيت لحم. جميع الحقوق محفوظة.">&copy; 2026 Bethlehem Chamber of Commerce & Industry. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"i18next.i18nPaths": "c:/Users/lenovo/Desktop/Test/bethlehem-chamber/frontend/i18n",
+		"liveServer.settings.port": 5501
+	}
+}
